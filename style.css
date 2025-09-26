@@ -141,3 +141,29 @@ body.dark-mode #taskList li { background: #2a2a2a; color: #fff; }
 .priority-High { background: #e53935; }
 .priority-Medium { background: #fbc02d; color:#000; }
 .priority-Low { background: #66bb6a; }
+
+/* Progress Bar */
+.progress-container {
+  width: 100%;
+  background: #eee;
+  border-radius: 10px;
+  margin-top: 15px;
+  position: relative;
+  height: 20px;
+}
+.progress-fill {
+  height: 100%;
+  width: 0%;
+  background: #4CAF50;
+  border-radius: 10px;
+  transition: width 0.3s ease;
+}
+#progressText {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 12px;
+  font-weight: bold;
+  color: #333;
+}
